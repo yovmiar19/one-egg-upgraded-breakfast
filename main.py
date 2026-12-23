@@ -7,9 +7,8 @@ smart addition upgrades one plain egg, to /output/entry.txt.
 import os
 
 ENTRY = (
-    "Fry one egg sunny-side up until the yolk is jammy, then shower it "
-    "with crushed salt-and-vinegar potato chips: shattering crunch and "
-    "sharp tang cutting the rich, runny center."
+    "Crown one sunny-side-up egg with crushed salt-and-vinegar chips: "
+    "shattering crunch and sharp tang against the rich, jammy yolk."
 )
 
 
